@@ -38,7 +38,9 @@ function stageCoverShot(state) {
   state.selectedItem = 'fish';
   state.verb = 'use';
   state.objective = 'Miso took the winding crank. Trade her a fish for it.';
-  placeMira(state, 420, 584, 1);
+  // Mira stands by the tower door, clear of the dialogue box (x 150..1130),
+  // facing back toward Miso and Bram so she reads whole in the cover.
+  placeMira(state, 1170, 584, -1);
   playScript(state.dialogue, 'cover_moment');
   return { mouseX: 518, mouseY: 372, hoverHotspot: 'cat' };
 }

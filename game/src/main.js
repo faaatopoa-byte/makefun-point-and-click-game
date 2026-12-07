@@ -409,7 +409,7 @@ function drawUiBand() {
   ctx.font = '13px Georgia, serif';
   ctx.textAlign = 'right';
   ctx.fillStyle = 'rgba(232,217,192,0.55)';
-  ctx.fillText('click to walk · right-click looks · WASD + E plays too', 1264, 714);
+  ctx.fillText('click to walk · right-click looks · WASD + E', 1252, 714);
 }
 
 function drawEndingCard() {
